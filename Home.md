@@ -1,1 +1,1 @@
-Welcome to the BidLogBook wiki! Hi Christel! HUGS AND KISSES
+Welcome to the BidLogBook wiki! Hi Christel! HUGS AND KISSES I miss you and the Boys.
