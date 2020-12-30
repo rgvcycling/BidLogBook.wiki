@@ -1,1 +1,1 @@
-Welcome to the BidLogBook wiki!
+Welcome to the BidLogBook wiki! Hi Christel!
